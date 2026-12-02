@@ -1,0 +1,3115 @@
+[
+  {
+    "id": "1",
+    "name": "Masala Omelette",
+    "category": "Breakfast",
+    "image": "",
+    "emoji": "🍳",
+    "description": "A simple masala omelette made with everyday kitchen ingredients.",
+    "diet": "Non-vegetarian",
+    "ingredients": [
+      {
+        "name": "Egg",
+        "quantity": 2,
+        "unit": "pieces"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Green Chilli",
+        "quantity": 1,
+        "unit": "piece"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 7,
+    "totalTime": 12,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 220,
+    "instructions": [
+      "Finely chop onion and green chilli.",
+      "Beat eggs with chopped vegetables and salt.",
+      "Heat oil in a pan and pour in the egg mixture.",
+      "Cook both sides until set and serve hot."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until masala omelette suits your preference.",
+    "tags": [
+      "breakfast",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Tomato Poha",
+    "category": "Breakfast",
+    "image": "",
+    "emoji": "🥣",
+    "description": "A simple tomato poha made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Poha",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Mustard Seeds",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 9,
+    "cookTime": 11,
+    "totalTime": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 237,
+    "instructions": [
+      "Rinse poha briefly and let it soften.",
+      "Heat oil and crackle mustard seeds.",
+      "Add onion, tomato, turmeric and salt; cook until soft.",
+      "Fold in poha and steam for a few minutes."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until tomato poha suits your preference.",
+    "tags": [
+      "breakfast",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Vegetable Upma",
+    "category": "Breakfast",
+    "image": "",
+    "emoji": "🥘",
+    "description": "A simple vegetable upma made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Semolina",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Carrot",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Peas",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Mustard Seeds",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 10,
+    "cookTime": 12,
+    "totalTime": 22,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 254,
+    "instructions": [
+      "Dry roast semolina and set aside.",
+      "Saute mustard seeds, onion, carrot and peas.",
+      "Add water and salt; bring to a simmer.",
+      "Slowly stir in semolina until fluffy."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until vegetable upma suits your preference.",
+    "tags": [
+      "breakfast",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Aloo Paratha",
+    "category": "Breakfast",
+    "image": "",
+    "emoji": "🫓",
+    "description": "A simple aloo paratha made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Wheat Flour",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Potato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Coriander",
+        "quantity": 2,
+        "unit": "tablespoons"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      }
+    ],
+    "prepTime": 15,
+    "cookTime": 20,
+    "totalTime": 35,
+    "difficulty": "Medium",
+    "servings": 2,
+    "calories": 271,
+    "instructions": [
+      "Boil and mash potatoes; mix with onion, coriander and salt.",
+      "Knead wheat flour into a soft dough.",
+      "Fill dough balls with potato mixture and roll gently.",
+      "Cook on a hot tawa with oil until golden on both sides."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until aloo paratha suits your preference.",
+    "tags": [
+      "breakfast",
+      "medium",
+      "quick"
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Banana Pancakes",
+    "category": "Breakfast",
+    "image": "",
+    "emoji": "🥞",
+    "description": "A simple banana pancakes made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Banana",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Wheat Flour",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Sugar",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      }
+    ],
+    "prepTime": 7,
+    "cookTime": 8,
+    "totalTime": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 288,
+    "instructions": [
+      "Mash banana in a bowl.",
+      "Mix with flour, milk and a little sugar to make batter.",
+      "Pour small rounds onto a lightly oiled pan.",
+      "Flip when bubbles appear and cook through."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until banana pancakes suits your preference.",
+    "tags": [
+      "breakfast",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Veg Fried Rice",
+    "category": "Lunch",
+    "image": "",
+    "emoji": "🍚",
+    "description": "A simple veg fried rice made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Carrot",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Peas",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Soy Sauce",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 9,
+    "cookTime": 11,
+    "totalTime": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 305,
+    "instructions": [
+      "Use cooled cooked rice.",
+      "Stir-fry onion, carrot and peas in hot oil.",
+      "Add rice, soy sauce and salt.",
+      "Toss on high heat and serve."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until veg fried rice suits your preference.",
+    "tags": [
+      "lunch",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Egg Fried Rice",
+    "category": "Lunch",
+    "image": "",
+    "emoji": "🍳",
+    "description": "A simple egg fried rice made with everyday kitchen ingredients.",
+    "diet": "Non-vegetarian",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Egg",
+        "quantity": 2,
+        "unit": "pieces"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Soy Sauce",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 8,
+    "cookTime": 10,
+    "totalTime": 18,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 322,
+    "instructions": [
+      "Scramble eggs in a hot pan and set aside.",
+      "Stir-fry onion briefly.",
+      "Add rice, soy sauce and salt.",
+      "Return eggs, toss well and serve."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until egg fried rice suits your preference.",
+    "tags": [
+      "lunch",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Tomato Rice",
+    "category": "Lunch",
+    "image": "",
+    "emoji": "🍅",
+    "description": "A simple tomato rice made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Green Chilli",
+        "quantity": 1,
+        "unit": "piece"
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 11,
+    "cookTime": 14,
+    "totalTime": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 339,
+    "instructions": [
+      "Cook rice and keep it fluffy.",
+      "Saute onion and green chilli in oil.",
+      "Add chopped tomatoes, turmeric and salt; cook until saucy.",
+      "Mix in rice gently."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until tomato rice suits your preference.",
+    "tags": [
+      "lunch",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Lemon Rice",
+    "category": "Lunch",
+    "image": "",
+    "emoji": "🍋",
+    "description": "A simple lemon rice made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Lemon",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Peanuts",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Mustard Seeds",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 7,
+    "cookTime": 8,
+    "totalTime": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 356,
+    "instructions": [
+      "Warm cooked rice and loosen the grains.",
+      "Temper mustard seeds, peanuts and turmeric in oil.",
+      "Turn off heat and mix in lemon juice and salt.",
+      "Fold the tempering through the rice."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until lemon rice suits your preference.",
+    "tags": [
+      "lunch",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Chickpea Salad",
+    "category": "Lunch",
+    "image": "",
+    "emoji": "🥗",
+    "description": "A simple chickpea salad made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Chickpeas",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Cucumber",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Lemon",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 5,
+    "totalTime": 10,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 373,
+    "instructions": [
+      "Drain and rinse cooked chickpeas.",
+      "Dice tomato, cucumber and onion.",
+      "Combine everything with lemon juice and salt.",
+      "Chill briefly or serve fresh."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until chickpea salad suits your preference.",
+    "tags": [
+      "lunch",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Dal Tadka",
+    "category": "Dinner",
+    "image": "",
+    "emoji": "🍲",
+    "description": "A simple dal tadka made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Lentils",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 15,
+    "cookTime": 20,
+    "totalTime": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 390,
+    "instructions": [
+      "Cook lentils with turmeric until soft.",
+      "Saute onion, garlic and tomato in oil.",
+      "Add cooked lentils and salt; simmer.",
+      "Adjust water and serve warm."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until dal tadka suits your preference.",
+    "tags": [
+      "dinner",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "12",
+    "name": "Paneer Bhurji",
+    "category": "Dinner",
+    "image": "",
+    "emoji": "🧀",
+    "description": "A simple paneer bhurji made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Green Chilli",
+        "quantity": 1,
+        "unit": "piece"
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 9,
+    "cookTime": 11,
+    "totalTime": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 227,
+    "instructions": [
+      "Crumble paneer.",
+      "Cook onion and green chilli in oil.",
+      "Add tomato, turmeric and salt; cook until soft.",
+      "Stir in paneer and cook for a few minutes."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until paneer bhurji suits your preference.",
+    "tags": [
+      "dinner",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "13",
+    "name": "Aloo Jeera",
+    "category": "Dinner",
+    "image": "",
+    "emoji": "🥔",
+    "description": "A simple aloo jeera made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Potato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Cumin",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Coriander",
+        "quantity": 2,
+        "unit": "tablespoons"
+      }
+    ],
+    "prepTime": 11,
+    "cookTime": 14,
+    "totalTime": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 244,
+    "instructions": [
+      "Boil potatoes and cut into cubes.",
+      "Heat oil and toast cumin seeds.",
+      "Add potatoes, turmeric and salt; toss until lightly crisp.",
+      "Finish with coriander."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until aloo jeera suits your preference.",
+    "tags": [
+      "dinner",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "14",
+    "name": "Garlic Pasta",
+    "category": "Dinner",
+    "image": "",
+    "emoji": "🍝",
+    "description": "A simple garlic pasta made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Pasta",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Chilli Flakes",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 9,
+    "cookTime": 11,
+    "totalTime": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 261,
+    "instructions": [
+      "Boil pasta in salted water and reserve a little water.",
+      "Warm olive oil and gently cook sliced garlic.",
+      "Add chilli flakes and pasta.",
+      "Toss with a splash of pasta water and serve."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until garlic pasta suits your preference.",
+    "tags": [
+      "dinner",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "15",
+    "name": "Quick Tomato Pasta",
+    "category": "Dinner",
+    "image": "",
+    "emoji": "🍝",
+    "description": "A simple quick tomato pasta made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Pasta",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 11,
+    "cookTime": 14,
+    "totalTime": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 278,
+    "instructions": [
+      "Cook pasta according to package instructions.",
+      "Saute onion and garlic in olive oil.",
+      "Add chopped tomato and salt; simmer into a sauce.",
+      "Mix pasta with sauce."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until quick tomato pasta suits your preference.",
+    "tags": [
+      "dinner",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "16",
+    "name": "Chicken Pepper Stir-fry",
+    "category": "Dinner",
+    "image": "",
+    "emoji": "🍗",
+    "description": "A simple chicken pepper stir-fry made with everyday kitchen ingredients.",
+    "diet": "Non-vegetarian",
+    "ingredients": [
+      {
+        "name": "Chicken",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Capsicum",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 14,
+    "cookTime": 16,
+    "totalTime": 30,
+    "difficulty": "Medium",
+    "servings": 2,
+    "calories": 295,
+    "instructions": [
+      "Cut chicken into small pieces and season with salt and pepper.",
+      "Cook chicken in hot oil until fully cooked.",
+      "Add onion and capsicum; stir-fry until tender-crisp.",
+      "Taste, adjust pepper and serve hot."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until chicken pepper stir-fry suits your preference.",
+    "tags": [
+      "dinner",
+      "medium",
+      "quick"
+    ]
+  },
+  {
+    "id": "17",
+    "name": "Vegetable Sandwich",
+    "category": "Snacks",
+    "image": "",
+    "emoji": "🥪",
+    "description": "A simple vegetable sandwich made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Bread",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Cucumber",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Butter",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 7,
+    "totalTime": 12,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 312,
+    "instructions": [
+      "Slice vegetables thinly.",
+      "Spread butter on bread slices.",
+      "Layer vegetables and season lightly.",
+      "Toast or serve as a fresh sandwich."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until vegetable sandwich suits your preference.",
+    "tags": [
+      "snack",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "18",
+    "name": "Cheese Toast",
+    "category": "Snacks",
+    "image": "",
+    "emoji": "🧀",
+    "description": "A simple cheese toast made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Bread",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Cheese",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Butter",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Chilli Flakes",
+        "quantity": 1,
+        "unit": "portion"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 5,
+    "totalTime": 10,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 329,
+    "instructions": [
+      "Butter bread lightly.",
+      "Add grated or sliced cheese.",
+      "Sprinkle chilli flakes.",
+      "Toast until cheese melts and edges crisp."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until cheese toast suits your preference.",
+    "tags": [
+      "snack",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "19",
+    "name": "Masala Corn",
+    "category": "Snacks",
+    "image": "",
+    "emoji": "🌽",
+    "description": "A simple masala corn made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Corn",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Butter",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Lemon",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Chilli Powder",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 5,
+    "totalTime": 10,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 346,
+    "instructions": [
+      "Boil corn until tender and drain.",
+      "Mix with butter while warm.",
+      "Add lemon juice, chilli powder and salt.",
+      "Toss and enjoy."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until masala corn suits your preference.",
+    "tags": [
+      "snack",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "20",
+    "name": "Fruit Yogurt Bowl",
+    "category": "Snacks",
+    "image": "",
+    "emoji": "🍓",
+    "description": "A simple fruit yogurt bowl made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Yogurt",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Banana",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Apple",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Honey",
+        "quantity": 1,
+        "unit": "portion"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 5,
+    "totalTime": 8,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 363,
+    "instructions": [
+      "Cut banana and apple into bite-sized pieces.",
+      "Add yogurt to a bowl.",
+      "Top with fruit and drizzle honey.",
+      "Serve chilled."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until fruit yogurt bowl suits your preference.",
+    "tags": [
+      "snack",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "21",
+    "name": "Mango Smoothie",
+    "category": "Drinks",
+    "image": "",
+    "emoji": "🥭",
+    "description": "A simple mango smoothie made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Mango",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Yogurt",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Honey",
+        "quantity": 1,
+        "unit": "portion"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 5,
+    "totalTime": 5,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 380,
+    "instructions": [
+      "Add mango, milk and yogurt to a blender.",
+      "Blend until smooth.",
+      "Sweeten with honey if needed.",
+      "Serve cold."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until mango smoothie suits your preference.",
+    "tags": [
+      "drink",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "22",
+    "name": "Banana Milkshake",
+    "category": "Drinks",
+    "image": "",
+    "emoji": "🥤",
+    "description": "A simple banana milkshake made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Banana",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Sugar",
+        "quantity": 1,
+        "unit": "tablespoon"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 5,
+    "totalTime": 5,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 397,
+    "instructions": [
+      "Peel and slice banana.",
+      "Blend banana, milk and sugar.",
+      "Blend until frothy.",
+      "Serve immediately."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until banana milkshake suits your preference.",
+    "tags": [
+      "drink",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "23",
+    "name": "Cucumber Raita",
+    "category": "Lunch",
+    "image": "",
+    "emoji": "🥒",
+    "description": "A simple cucumber raita made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Yogurt",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Cucumber",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Cumin",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 5,
+    "totalTime": 8,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 234,
+    "instructions": [
+      "Grate or finely chop cucumber.",
+      "Whisk yogurt until smooth.",
+      "Mix cucumber, cumin and salt into yogurt.",
+      "Chill before serving."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until cucumber raita suits your preference.",
+    "tags": [
+      "side",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "24",
+    "name": "Simple Vegetable Soup",
+    "category": "Dinner",
+    "image": "",
+    "emoji": "🥣",
+    "description": "A simple simple vegetable soup made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Carrot",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Potato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Peas",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Pepper",
+        "quantity": 1,
+        "unit": "portion"
+      }
+    ],
+    "prepTime": 14,
+    "cookTime": 16,
+    "totalTime": 30,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 251,
+    "instructions": [
+      "Dice vegetables into small pieces.",
+      "Simmer vegetables in water until tender.",
+      "Season with salt and pepper.",
+      "Mash a few vegetables for a thicker texture and serve."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until simple vegetable soup suits your preference.",
+    "tags": [
+      "dinner",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "25",
+    "name": "Besan Chilla",
+    "category": "Breakfast",
+    "image": "",
+    "emoji": "🫓",
+    "description": "A simple besan chilla made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Gram Flour",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Green Chilli",
+        "quantity": 1,
+        "unit": "piece"
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      }
+    ],
+    "prepTime": 8,
+    "cookTime": 10,
+    "totalTime": 18,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 268,
+    "instructions": [
+      "Mix gram flour with water to make a smooth batter.",
+      "Add chopped onion, tomato, chilli, turmeric and salt.",
+      "Spread batter on a warm oiled pan.",
+      "Cook both sides until golden."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until besan chilla suits your preference.",
+    "tags": [
+      "breakfast",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "26",
+    "name": "Pav Bhaji Quick",
+    "category": "Dinner",
+    "image": "",
+    "emoji": "🍛",
+    "description": "A simple pav bhaji quick made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Potato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Peas",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Capsicum",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Butter",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Pav Bhaji Masala",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 15,
+    "cookTime": 20,
+    "totalTime": 35,
+    "difficulty": "Medium",
+    "servings": 2,
+    "calories": 285,
+    "instructions": [
+      "Boil potato and peas until soft.",
+      "Cook onion, tomato and capsicum with butter and spice.",
+      "Add boiled vegetables and mash together.",
+      "Simmer to desired texture and serve with toasted pav."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until pav bhaji quick suits your preference.",
+    "tags": [
+      "dinner",
+      "medium",
+      "quick"
+    ]
+  },
+  {
+    "id": "27",
+    "name": "Chilli Garlic Noodles",
+    "category": "Lunch",
+    "image": "",
+    "emoji": "🍜",
+    "description": "A simple chilli garlic noodles made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Noodles",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "Capsicum",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Carrot",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Soy Sauce",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      }
+    ],
+    "prepTime": 9,
+    "cookTime": 11,
+    "totalTime": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 302,
+    "instructions": [
+      "Cook noodles and drain.",
+      "Saute garlic in oil.",
+      "Add sliced capsicum and carrot and stir-fry.",
+      "Add noodles and soy sauce; toss on high heat."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until chilli garlic noodles suits your preference.",
+    "tags": [
+      "lunch",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "28",
+    "name": "Peanut Butter Banana Toast",
+    "category": "Breakfast",
+    "image": "",
+    "emoji": "🍞",
+    "description": "A simple peanut butter banana toast made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Bread",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Banana",
+        "quantity": 1,
+        "unit": "portion"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 5,
+    "totalTime": 5,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 319,
+    "instructions": [
+      "Toast bread to your liking.",
+      "Spread peanut butter over toast.",
+      "Slice banana and arrange on top.",
+      "Serve immediately."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until peanut butter banana toast suits your preference.",
+    "tags": [
+      "breakfast",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "29",
+    "name": "Spinach Dal",
+    "category": "Dinner",
+    "image": "",
+    "emoji": "🥬",
+    "description": "A simple spinach dal made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Lentils",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Spinach",
+        "quantity": 2,
+        "unit": "cups"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      }
+    ],
+    "prepTime": 15,
+    "cookTime": 20,
+    "totalTime": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 336,
+    "instructions": [
+      "Cook lentils until soft.",
+      "Saute onion and garlic in oil.",
+      "Add spinach and cook until wilted.",
+      "Mix in lentils, turmeric and salt; simmer."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until spinach dal suits your preference.",
+    "tags": [
+      "dinner",
+      "easy",
+      "quick"
+    ]
+  },
+  {
+    "id": "30",
+    "name": "Simple Rice Kheer",
+    "category": "Desserts",
+    "image": "",
+    "emoji": "🍮",
+    "description": "A simple simple rice kheer made with everyday kitchen ingredients.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Sugar",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Cardamom",
+        "quantity": 1,
+        "unit": "portion"
+      }
+    ],
+    "prepTime": 15,
+    "cookTime": 30,
+    "totalTime": 45,
+    "difficulty": "Medium",
+    "servings": 2,
+    "calories": 353,
+    "instructions": [
+      "Rinse rice and add to milk in a heavy pot.",
+      "Simmer gently, stirring often, until rice softens.",
+      "Add sugar and cardamom.",
+      "Cook until creamy and serve warm or chilled."
+    ],
+    "tips": "Taste as you cook and adjust seasoning until simple rice kheer suits your preference.",
+    "tags": [
+      "dessert",
+      "medium",
+      "quick"
+    ]
+  },
+  {
+    "id": "pantrypal-031",
+    "name": "French Fries",
+    "category": "Snacks",
+    "image": "",
+    "emoji": "🥨",
+    "description": "Potato is cut into strips and fried until crisp, then seasoned with salt.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Potato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 7,
+    "totalTime": 12,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 180,
+    "instructions": [
+      "Heat oil in a deep pan.",
+      "Cut potato into thin, even strips.",
+      "Soak strips briefly and pat dry.",
+      "Fry until golden and crisp.",
+      "Drain and season with salt."
+    ],
+    "tips": "Double frying gives extra-crisp fries.",
+    "tags": [
+      "snacks",
+      "quick"
+    ]
+  },
+  {
+    "id": "pantrypal-032",
+    "name": "Potato Sandwich",
+    "category": "Snacks",
+    "image": "",
+    "emoji": "🥨",
+    "description": "A toasted sandwich filled with spiced potato.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Bread",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Potato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Butter",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Green Chilli",
+        "quantity": 1,
+        "unit": "piece"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 5,
+    "totalTime": 10,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 200,
+    "instructions": [
+      "Boil and mash potatoes.",
+      "Cook onion and chilli in butter.",
+      "Mix potato and salt with the vegetables.",
+      "Spread filling over bread and toast."
+    ],
+    "tips": "Serve hot with chutney or ketchup.",
+    "tags": [
+      "snacks",
+      "quick"
+    ]
+  },
+  {
+    "id": "pantrypal-033",
+    "name": "Besan Toast",
+    "category": "Snacks",
+    "image": "",
+    "emoji": "🥨",
+    "description": "Savory gram-flour-coated bread.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Bread",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Gram Flour",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 10,
+    "totalTime": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 210,
+    "instructions": [
+      "Mix gram flour, onion, turmeric, salt and water.",
+      "Dip bread into the batter.",
+      "Pan-fry until crisp on both sides.",
+      "Serve hot."
+    ],
+    "tips": "Cut diagonally for a neat presentation.",
+    "tags": [
+      "snacks",
+      "quick"
+    ]
+  },
+  {
+    "id": "pantrypal-034",
+    "name": "Corn Chaat",
+    "category": "Snacks",
+    "image": "",
+    "emoji": "🥨",
+    "description": "Bright sweet-corn snack with lemon and spices.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Corn",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Lemon",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Coriander",
+        "quantity": 2,
+        "unit": "tablespoons"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 5,
+    "totalTime": 10,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 170,
+    "instructions": [
+      "Boil or saute the corn.",
+      "Mix with diced onion and tomato.",
+      "Add lemon juice and coriander.",
+      "Season with salt and serve."
+    ],
+    "tips": "A pinch of chilli powder adds extra kick.",
+    "tags": [
+      "snacks",
+      "quick"
+    ]
+  },
+  {
+    "id": "pantrypal-035",
+    "name": "Sprouts Salad",
+    "category": "Lunch",
+    "image": "",
+    "emoji": "🍲",
+    "description": "A fresh protein-rich sprout salad.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Sprouts",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Cucumber",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Lemon",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 5,
+    "totalTime": 10,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 190,
+    "instructions": [
+      "Rinse and lightly steam sprouts if desired.",
+      "Chop vegetables.",
+      "Combine sprouts and vegetables.",
+      "Dress with lemon and salt."
+    ],
+    "tips": "Keep chilled until serving.",
+    "tags": [
+      "lunch",
+      "quick"
+    ]
+  },
+  {
+    "id": "pantrypal-036",
+    "name": "Vegetable Pulao",
+    "category": "Lunch",
+    "image": "",
+    "emoji": "🍲",
+    "description": "Fragrant rice cooked with vegetables.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Carrot",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Peas",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Cumin",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 11,
+    "cookTime": 19,
+    "totalTime": 30,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 320,
+    "instructions": [
+      "Wash and soak rice briefly.",
+      "Saute cumin and onion in oil.",
+      "Add vegetables and rice.",
+      "Pour in measured water and cook until tender."
+    ],
+    "tips": "Let pulao rest covered for five minutes.",
+    "tags": [
+      "lunch",
+      "homestyle"
+    ]
+  },
+  {
+    "id": "pantrypal-037",
+    "name": "Rajma Rice Bowl",
+    "category": "Lunch",
+    "image": "",
+    "emoji": "🍲",
+    "description": "Kidney beans curry served with rice.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Kidney Beans",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Rice",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "Cumin",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 14,
+    "cookTime": 26,
+    "totalTime": 40,
+    "difficulty": "Medium",
+    "servings": 2,
+    "calories": 410,
+    "instructions": [
+      "Cook rice until fluffy.",
+      "Saute onion and garlic.",
+      "Add tomato, kidney beans and cumin.",
+      "Simmer until thick and serve over rice."
+    ],
+    "tips": "Mash a few beans to thicken the curry.",
+    "tags": [
+      "lunch",
+      "homestyle"
+    ]
+  },
+  {
+    "id": "pantrypal-038",
+    "name": "Creamy Mushroom Pasta",
+    "category": "Lunch",
+    "image": "",
+    "emoji": "🍲",
+    "description": "Creamy pasta with mushrooms and garlic.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Pasta",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Mushroom",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "Butter",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": 1,
+        "unit": "portion"
+      }
+    ],
+    "prepTime": 9,
+    "cookTime": 16,
+    "totalTime": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 430,
+    "instructions": [
+      "Cook pasta and reserve some water.",
+      "Saute mushrooms and garlic in butter.",
+      "Add milk and simmer briefly.",
+      "Toss in pasta and season."
+    ],
+    "tips": "Use hot pasta water to adjust consistency.",
+    "tags": [
+      "lunch",
+      "homestyle"
+    ]
+  },
+  {
+    "id": "pantrypal-039",
+    "name": "Chicken Biryani",
+    "category": "Dinner",
+    "image": "",
+    "emoji": "🍛",
+    "description": "Fragrant rice and spiced chicken cooked together.",
+    "diet": "Non-vegetarian",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Chicken",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Yogurt",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Biryani Masala",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 19,
+    "cookTime": 36,
+    "totalTime": 55,
+    "difficulty": "Medium",
+    "servings": 2,
+    "calories": 520,
+    "instructions": [
+      "Marinate chicken with yogurt and biryani masala.",
+      "Cook onions and tomatoes until soft.",
+      "Add chicken and cook partially.",
+      "Layer with soaked rice and cook until tender."
+    ],
+    "tips": "Rest covered before gently fluffing.",
+    "tags": [
+      "dinner",
+      "homestyle"
+    ]
+  },
+  {
+    "id": "pantrypal-040",
+    "name": "Egg Curry",
+    "category": "Dinner",
+    "image": "",
+    "emoji": "🍛",
+    "description": "Boiled eggs in a flavorful tomato gravy.",
+    "diet": "Non-vegetarian",
+    "ingredients": [
+      {
+        "name": "Egg",
+        "quantity": 2,
+        "unit": "pieces"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Cumin",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 11,
+    "cookTime": 19,
+    "totalTime": 30,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 330,
+    "instructions": [
+      "Boil eggs and remove shells.",
+      "Saute onion and garlic.",
+      "Add tomatoes, turmeric and cumin.",
+      "Add eggs and simmer in the gravy."
+    ],
+    "tips": "Score eggs lightly so the gravy can enter.",
+    "tags": [
+      "dinner",
+      "homestyle"
+    ]
+  },
+  {
+    "id": "pantrypal-041",
+    "name": "Paneer Butter Masala",
+    "category": "Dinner",
+    "image": "",
+    "emoji": "🍛",
+    "description": "Soft paneer in rich tomato-butter gravy.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Butter",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Cream",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "Cumin",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 11,
+    "cookTime": 19,
+    "totalTime": 30,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 390,
+    "instructions": [
+      "Blend or cook tomatoes with garlic.",
+      "Simmer tomato puree with butter and cumin.",
+      "Add paneer and cream.",
+      "Cook gently until hot and serve."
+    ],
+    "tips": "Avoid boiling after adding paneer. ",
+    "tags": [
+      "dinner",
+      "homestyle"
+    ]
+  },
+  {
+    "id": "pantrypal-042",
+    "name": "Vegetable Curry",
+    "category": "Dinner",
+    "image": "",
+    "emoji": "🍛",
+    "description": "A flexible mixed-vegetable curry.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Potato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Carrot",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Peas",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 12,
+    "cookTime": 23,
+    "totalTime": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 280,
+    "instructions": [
+      "Saute onion in oil.",
+      "Add tomato and spices.",
+      "Add chopped vegetables and water.",
+      "Simmer until vegetables are tender."
+    ],
+    "tips": "Use whatever firm vegetables you have on hand.",
+    "tags": [
+      "dinner",
+      "homestyle"
+    ]
+  },
+  {
+    "id": "pantrypal-043",
+    "name": "Khichdi",
+    "category": "Dinner",
+    "image": "",
+    "emoji": "🍛",
+    "description": "Comforting one-pot rice and lentil porridge.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Lentils",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Cumin",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 11,
+    "cookTime": 19,
+    "totalTime": 30,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 300,
+    "instructions": [
+      "Rinse rice and lentils.",
+      "Toast cumin in oil.",
+      "Add rice, lentils, turmeric and water.",
+      "Cook until soft and porridge-like."
+    ],
+    "tips": "Add hot water until the preferred texture is reached.",
+    "tags": [
+      "dinner",
+      "homestyle"
+    ]
+  },
+  {
+    "id": "pantrypal-044",
+    "name": "Palak Paneer",
+    "category": "Dinner",
+    "image": "",
+    "emoji": "🍛",
+    "description": "Paneer cooked with a creamy spinach sauce.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Spinach",
+        "quantity": 2,
+        "unit": "cups"
+      },
+      {
+        "name": "Paneer",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "Cream",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 12,
+    "cookTime": 23,
+    "totalTime": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 360,
+    "instructions": [
+      "Blanch spinach and blend until smooth.",
+      "Saute onion and garlic.",
+      "Add spinach puree and turmeric.",
+      "Fold in paneer and cream."
+    ],
+    "tips": "Add paneer just before serving.",
+    "tags": [
+      "dinner",
+      "homestyle"
+    ]
+  },
+  {
+    "id": "pantrypal-045",
+    "name": "Aloo Gobi",
+    "category": "Dinner",
+    "image": "",
+    "emoji": "🍛",
+    "description": "Dry potato and cauliflower stir-curry.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Potato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Cauliflower",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "name": "Cumin",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "prepTime": 11,
+    "cookTime": 19,
+    "totalTime": 30,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 250,
+    "instructions": [
+      "Cut potato and cauliflower evenly.",
+      "Toast cumin in oil.",
+      "Add vegetables, tomato and spices.",
+      "Cover and cook until tender."
+    ],
+    "tips": "Remove the lid near the end for a dry finish.",
+    "tags": [
+      "dinner",
+      "homestyle"
+    ]
+  },
+  {
+    "id": "pantrypal-046",
+    "name": "Cold Coffee",
+    "category": "Drinks",
+    "image": "",
+    "emoji": "🥤",
+    "description": "A chilled creamy coffee drink.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Coffee",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Sugar",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Ice",
+        "quantity": 1,
+        "unit": "portion"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 5,
+    "totalTime": 5,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 180,
+    "instructions": [
+      "Brew strong coffee and cool it.",
+      "Add coffee, milk and sugar to a blender.",
+      "Blend with ice until frothy.",
+      "Serve immediately."
+    ],
+    "tips": "Use chilled milk for the creamiest result.",
+    "tags": [
+      "drinks",
+      "quick"
+    ]
+  },
+  {
+    "id": "pantrypal-047",
+    "name": "Lemon Drink",
+    "category": "Drinks",
+    "image": "",
+    "emoji": "🥤",
+    "description": "Refreshing sweet-lemon drink.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Lemon",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Sugar",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Water",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Mint",
+        "quantity": 1,
+        "unit": "portion"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 5,
+    "totalTime": 5,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 90,
+    "instructions": [
+      "Squeeze lemon juice into a jug.",
+      "Add sugar and water.",
+      "Stir until sugar dissolves.",
+      "Serve over ice with mint."
+    ],
+    "tips": "Adjust sweetness after chilling.",
+    "tags": [
+      "drinks",
+      "quick"
+    ]
+  },
+  {
+    "id": "pantrypal-048",
+    "name": "Mango Lassi",
+    "category": "Drinks",
+    "image": "",
+    "emoji": "🥤",
+    "description": "Creamy mango and yogurt cooler.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Mango",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Yogurt",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Sugar",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Cardamom",
+        "quantity": 1,
+        "unit": "portion"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 5,
+    "totalTime": 5,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 220,
+    "instructions": [
+      "Add mango and yogurt to a blender.",
+      "Pour in milk and sugar.",
+      "Blend until smooth.",
+      "Serve chilled with cardamom."
+    ],
+    "tips": "Frozen mango makes a thicker lassi.",
+    "tags": [
+      "drinks",
+      "quick"
+    ]
+  },
+  {
+    "id": "pantrypal-049",
+    "name": "Green Tea Lemonade",
+    "category": "Drinks",
+    "image": "",
+    "emoji": "🥤",
+    "description": "Light lemonade infused with green tea.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Tea",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Lemon",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Honey",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Water",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Mint",
+        "quantity": 1,
+        "unit": "portion"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 5,
+    "totalTime": 10,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 60,
+    "instructions": [
+      "Steep tea and let it cool.",
+      "Mix with lemon juice and honey.",
+      "Stir in cold water.",
+      "Serve with mint and ice."
+    ],
+    "tips": "Do not steep the tea too long or it will turn bitter.",
+    "tags": [
+      "drinks",
+      "quick"
+    ]
+  },
+  {
+    "id": "pantrypal-050",
+    "name": "Banana Dessert Bowl",
+    "category": "Desserts",
+    "image": "",
+    "emoji": "🍮",
+    "description": "A quick banana bowl with yogurt and honey.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Banana",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Yogurt",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Honey",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Peanuts",
+        "quantity": 1,
+        "unit": "portion"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 5,
+    "totalTime": 5,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 240,
+    "instructions": [
+      "Slice banana.",
+      "Add yogurt to a bowl.",
+      "Top with banana and peanuts.",
+      "Drizzle honey before serving."
+    ],
+    "tips": "Freeze banana briefly for a firmer texture.",
+    "tags": [
+      "desserts",
+      "quick"
+    ]
+  },
+  {
+    "id": "pantrypal-051",
+    "name": "Chocolate Mug Cake",
+    "category": "Desserts",
+    "image": "",
+    "emoji": "🍮",
+    "description": "A fast single-serving chocolate cake.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Wheat Flour",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Cocoa Powder",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Sugar",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Oil",
+        "quantity": 1,
+        "unit": "tablespoon"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 5,
+    "totalTime": 5,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 350,
+    "instructions": [
+      "Mix flour, cocoa, sugar and milk in a mug.",
+      "Add oil and stir until smooth.",
+      "Microwave until just set.",
+      "Rest briefly before eating."
+    ],
+    "tips": "Do not overcook, or the cake can become dry.",
+    "tags": [
+      "desserts",
+      "quick"
+    ]
+  },
+  {
+    "id": "pantrypal-052",
+    "name": "Apple Cinnamon Oats",
+    "category": "Desserts",
+    "image": "",
+    "emoji": "🍮",
+    "description": "Warm oats with apple and cinnamon.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Oats",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Apple",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Honey",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Cinnamon",
+        "quantity": 1,
+        "unit": "portion"
+      }
+    ],
+    "prepTime": 5,
+    "cookTime": 7,
+    "totalTime": 12,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 280,
+    "instructions": [
+      "Dice the apple.",
+      "Simmer oats and milk.",
+      "Add apple and cinnamon.",
+      "Sweeten with honey."
+    ],
+    "tips": "Cook the apple with oats for softer pieces.",
+    "tags": [
+      "desserts",
+      "quick"
+    ]
+  },
+  {
+    "id": "pantrypal-053",
+    "name": "Lemon Rice Cake",
+    "category": "Desserts",
+    "image": "",
+    "emoji": "🍮",
+    "description": "A simple creamy rice dessert with lemon.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Sugar",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Lemon",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "name": "Cardamom",
+        "quantity": 1,
+        "unit": "portion"
+      }
+    ],
+    "prepTime": 14,
+    "cookTime": 26,
+    "totalTime": 40,
+    "difficulty": "Medium",
+    "servings": 2,
+    "calories": 310,
+    "instructions": [
+      "Cook rice in milk until very soft.",
+      "Stir in sugar and cardamom.",
+      "Add lemon zest off the heat.",
+      "Chill and serve in small bowls."
+    ],
+    "tips": "Use only zest and avoid the bitter pith.",
+    "tags": [
+      "desserts",
+      "homestyle"
+    ]
+  },
+  {
+    "id": "pantrypal-054",
+    "name": "Semolina Halwa",
+    "category": "Desserts",
+    "image": "",
+    "emoji": "🍮",
+    "description": "Classic warm semolina pudding.",
+    "diet": "Vegetarian",
+    "ingredients": [
+      {
+        "name": "Semolina",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Sugar",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "name": "Ghee",
+        "quantity": 1,
+        "unit": "portion"
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Cardamom",
+        "quantity": 1,
+        "unit": "portion"
+      }
+    ],
+    "prepTime": 7,
+    "cookTime": 13,
+    "totalTime": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "calories": 380,
+    "instructions": [
+      "Warm ghee and roast semolina.",
+      "Add milk carefully while stirring.",
+      "Cook until the mixture thickens.",
+      "Add sugar and cardamom; serve warm."
+    ],
+    "tips": "Keep stirring while adding liquid to avoid lumps.",
+    "tags": [
+      "desserts",
+      "homestyle"
+    ]
+  }
+]

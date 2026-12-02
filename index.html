@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#234D32" />
+  <meta name="description" content="PantryPal finds recipes based on ingredients you already have." />
+  <title>PantryPal — Cook Smart. Waste Less.</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23234D32'/%3E%3Ctext x='50' y='68' text-anchor='middle' font-size='58'%3E🍃%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar" id="top">
+    <div class="nav-wrap">
+      <a class="brand" href="#top" aria-label="PantryPal home">
+        <span class="brand-mark">🍃</span><span>Pantry<span>Pal</span></span>
+      </a>
+      <button class="menu-btn" id="menuButton" aria-expanded="false" aria-label="Open menu">☰</button>
+      <nav class="nav-links" id="mainNav">
+        <a href="#discover">Discover</a>
+        <a href="#recipeResults">Find Recipes</a>
+        <button class="nav-favorite" id="showFavorites">♡ Favorites <span id="favCount">0</span></button>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> Cook with confidence</div>
+        <h1>Good food starts with <em>what you have.</em></h1>
+        <p>Tell us what's in your kitchen. We'll find something delicious you can make right now.</p>
+        <div class="hero-actions">
+          <button class="primary-btn" id="heroFind">Find My Recipes <span>→</span></button>
+          <button class="secondary-btn" id="heroExplore">Explore Recipes</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="recipeStat">54+</strong><span>Recipes</span></div>
+          <div><strong>Quick</strong><span>Meal ideas</span></div>
+          <div><strong>Less</strong><strong class="stat-sub">food waste</strong></div>
+          <div><strong>Simple</strong><span>Ingredients</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Fresh ingredients illustration">
+        <div class="hero-plate">
+          <span class="hero-emoji main">🥗</span>
+          <span class="hero-emoji tomato">🍅</span>
+          <span class="hero-emoji lemon">🍋</span>
+        </div>
+        <div class="floating-card card-one"><b>Fresh</b><span>simple ingredients</span></div>
+        <div class="floating-card card-two"><span>✓</span><b>Made with what you have</b></div>
+      </div>
+    </section>
+
+    <section class="pantry-section" id="discover">
+      <div class="section-heading">
+        <div><span class="step">STEP 01</span><h2>What's in your pantry?</h2></div>
+        <button class="text-btn" id="clearIngredients">Clear all</button>
+      </div>
+      <div class="ingredient-entry">
+        <span class="search-icon">⌕</span>
+        <input id="ingredientInput" type="text" placeholder="Search or add an ingredient..." autocomplete="off" />
+        <button class="add-btn" id="addIngredient">Add ingredient <span>＋</span></button>
+        <div class="suggestions hidden" id="suggestions"></div>
+      </div>
+      <div class="ingredient-chips" id="ingredientChips"><span class="empty-hint">Your ingredients will appear here</span></div>
+      <div class="pantry-footer">
+        <span id="ingredientCount">0 ingredients selected</span>
+        <button class="primary-btn" id="findRecipes">Find My Recipes <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="waste-section hidden" id="wasteSection">
+      <div class="waste-icon">♻</div>
+      <div><span class="eyebrow">USE IT BEFORE YOU LOSE IT</span><h3 id="wasteTitle">Best use for your ingredients</h3><p id="wasteText"></p></div>
+    </section>
+
+    <section class="results-section" id="recipeResults">
+      <div class="results-heading">
+        <div><span class="step">STEP 02</span><h2 id="resultsHeading">Recipes to get you inspired</h2><p id="resultsSub">Explore the collection or add ingredients for a real match.</p></div>
+        <div class="search-box"><span>⌕</span><input id="recipeSearch" type="search" placeholder="Search recipes or ingredients..." /></div>
+      </div>
+      <div class="filter-row">
+        <div class="filter-pills" id="categoryFilters">
+          <button class="filter active" data-category="All">All recipes</button>
+          <button class="filter" data-category="Breakfast">Breakfast</button>
+          <button class="filter" data-category="Lunch">Lunch</button>
+          <button class="filter" data-category="Dinner">Dinner</button>
+          <button class="filter" data-category="Snacks">Snacks</button>
+          <button class="filter" data-category="Drinks">Drinks</button>
+          <button class="filter" data-category="Desserts">Desserts</button>
+        </div>
+        <div class="select-filters">
+          <select id="dietFilter" aria-label="Diet"><option value="All">All diets</option><option value="Vegetarian">Vegetarian</option><option value="Non-vegetarian">Non-vegetarian</option></select>
+          <select id="timeFilter" aria-label="Cooking time"><option value="0">Any time</option><option value="15">15 min or less</option><option value="30">30 min or less</option><option value="45">45 min or less</option></select>
+          <select id="difficultyFilter" aria-label="Difficulty"><option value="All">All difficulty</option><option value="Easy">Easy</option><option value="Medium">Medium</option><option value="Hard">Hard</option></select>
+          <select id="sortFilter" aria-label="Sort recipes"><option value="match">Best match</option><option value="time">Fastest first</option><option value="name">Alphabetical</option></select>
+        </div>
+      </div>
+      <div class="results-meta"><span id="resultCount">0 recipes</span><button class="random-btn" id="randomRecipe">🎲 Surprise me</button></div>
+      <div class="recipe-grid" id="recipeGrid"></div>
+      <div class="no-results hidden" id="noResults"><div>🫙</div><h3>No recipes found</h3><p>Try another ingredient or reset the filters.</p><button class="secondary-btn" id="resetFilters">Reset filters</button></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div><span class="eyebrow">ABOUT PANTRYPAL</span><h2>Less searching. Better cooking.</h2></div>
+      <p>PantryPal helps you turn everyday ingredients into delicious meals. Discover recipes based on what's already in your kitchen, follow clear step-by-step instructions, and waste less food.</p>
+      <div class="about-points"><div><strong>01</strong><span>Add ingredients</span></div><div><strong>02</strong><span>See real matches</span></div><div><strong>03</strong><span>Cook step by step</span></div></div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#top"><span class="brand-mark">🍃</span><span>Pantry<span>Pal</span></span></a>
+    <p>Cook Smart. Waste Less.</p>
+    <div><a href="#recipeResults">Discover</a><button id="footerFavorites">Favorites</button><a href="#about">About</a></div>
+  </footer>
+
+  <div class="modal hidden" id="recipeModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-panel">
+      <button class="modal-close" id="closeModal" aria-label="Close recipe">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="cooking-mode hidden" id="cookingMode">
+    <header><button id="exitCooking">← Exit cooking</button><div><span id="cookingRecipeName"></span><small id="cookingStepCounter"></small></div><span id="cookingStatus">0 of 0 complete</span></header>
+    <main><div class="cook-progress"><span id="cookProgress"></span></div><div class="cook-step"><span class="step-kicker" id="cookStepKicker"></span><h2 id="cookStepText"></h2><button class="complete-step" id="completeStep">✓ Mark step complete</button></div><div class="cook-controls"><button id="previousStep">← Previous</button><button class="primary-btn" id="nextStep">Next Step →</button></div></main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
